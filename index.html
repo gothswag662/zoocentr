@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Зооцентр — Ветклиника в Ижевске</title>
+    <meta name="description" content="Ветклиника «Зооцентр» в Ижевске: Гостиница для животных, зоомагазин, приём врача. улица Холмогорова, 27А. ★ 4,8 на Яндекс.Картах — 173 оценки. Пн вых.; Вт–Сб 10:00–20:00; Вс вых.">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Зооцентр — Ветклиника в Ижевске">
+    <meta property="og:description" content="Ветклиника «Зооцентр» в Ижевске: Гостиница для животных, зоомагазин, приём врача. улица Холмогорова, 27А. ★ 4,8 на Яндекс.Картах — 173 оценки. Пн вых.; Вт–Сб 10:00–20:00; Вс вых.">
+    <meta property="og:image" content="assets/img/zoocentr-1.jpg">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="theme-color" content="#0e9f8a">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32' fill='%230e9f8a'%3E%3Cpath d='M16 3l8 9v8l-4 4-4-4v-8l8-9z'/%3E%3C/svg%3E">
+</head>
+<body>
+    <header class="header">
+        <div class="container header__wrapper">
+            <a href="#hero" class="header__logo">Зооцентр</a>
+
+            <nav class="nav">
+                <ul class="nav__list"><li><a href="#services" class="nav__link">Наши услуги</a></li><li><a href="#gallery" class="nav__link">Галерея</a></li><li><a href="#reviews" class="nav__link">Отзывы</a></li><li><a href="#contacts" class="nav__link">Контакты</a></li>
+                </ul>
+                <div class="nav__contacts">
+                    <a href="tel:+79124484882" class="nav__phone">+7 (912) 448-48-82</a>
+                    <button class="theme-toggle" id="themeToggle" aria-label="Переключить тему">
+                        <svg class="theme-toggle__icon sun" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></svg>
+                        <svg class="theme-toggle__icon moon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+                    </button>
+                    <button class="nav__burger" id="navBurger" aria-label="Открыть меню" aria-expanded="false" aria-controls="mobileMenu">
+                        <span></span><span></span><span></span>
+                    </button>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Мобильное меню вынесено из шапки, чтобы fixed работал от окна -->
+    <div class="mobile-menu" id="mobileMenu" aria-hidden="true">
+        <ul class="mobile-menu__list"><li><a href="#services" class="mobile-menu__link">Наши услуги</a></li><li><a href="#gallery" class="mobile-menu__link">Галерея</a></li><li><a href="#reviews" class="mobile-menu__link">Отзывы</a></li><li><a href="#contacts" class="mobile-menu__link">Контакты</a></li>
+        </ul>
+        <a href="tel:+79124484882" class="mobile-menu__phone">+7 (912) 448-48-82</a>
+    </div>
+
+    <section class="hero" id="hero">
+        <div class="hero__overlay"></div>
+        <div class="container hero__wrapper">
+            <div class="hero__content">
+                <span class="hero__badge">★ 4,8 на Яндекс.Картах · 173 оценки</span>
+                <h1 class="hero__title">Ветклиника <br><span class="hero__title-accent">Зооцентр</span></h1>
+                <p class="hero__subtitle">Гостиница для животных, зоомагазин, приём врача. Пн вых.; Вт–Сб 10:00–20:00; Вс вых.</p>
+                <div class="hero__cta">
+                    <a href="#contacts" class="btn btn--primary">Записаться</a>
+                    <a href="tel:+79124484882" class="btn btn--outline">Позвонить: +7 (912) 448-48-82</a>
+                </div>
+                <div class="hero__stats"><div class="stat"><span class="stat__number">Пн вых.; Вт–Сб 10:00–20:00; Вс вых.</span><span class="stat__label">Режим работы</span></div><div class="stat"><span class="stat__number">улица Холмогорова, 27А</span><span class="stat__label">Ижевск</span></div><div class="stat"><span class="stat__number">★ 4,8</span><span class="stat__label">173 оценки</span></div></div>
+            </div>
+            <div class="hero__image">
+                <img src="assets/img/zoocentr-1.jpg" alt="Зооцентр — ветклиника в Ижевске" class="hero__img">
+            </div>
+        </div>
+    </section>
+
+    <section class="advantages" id="advantages">
+        <div class="container">
+            <h2 class="section__title">Почему к нам обращаются</h2>
+            <div class="advantages__grid">
+                <div class="advantage-card">
+                    <div class="advantage-card__icon"><svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l2.7 5.6 6.3.9-4.5 4.4 1.1 6.1-5.6-3-5.6 3 1.1-6.1L3 9.5l6.3-.9L12 3z"/></svg></div>
+                    <h3 class="advantage-card__title">Репутация</h3>
+                    <p class="advantage-card__text">★ 4,8 на Яндекс.Картах, 173 оценки.</p>
+                </div>
+                <div class="advantage-card">
+                    <div class="advantage-card__icon"><svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></div>
+                    <h3 class="advantage-card__title">Удобный график</h3>
+                    <p class="advantage-card__text">Пн вых.; Вт–Сб 10:00–20:00; Вс вых.</p>
+                </div>
+                <div class="advantage-card">
+                    <div class="advantage-card__icon"><svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-6-5.5-6-10a6 6 0 1 1 12 0c0 4.5-6 10-6 10z"/><circle cx="12" cy="11" r="2.5"/></svg></div>
+                    <h3 class="advantage-card__title">Удобное расположение</h3>
+                    <p class="advantage-card__text">Ижевск, улица Холмогорова, 27А.</p>
+                </div>
+                <div class="advantage-card">
+                    <div class="advantage-card__icon"><svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l2 5.5L19.5 10 14 12l-2 5.5L10 12 4.5 10 10 8.5 12 3z"/><path d="M19 17l.8 2.2L22 20l-2.2.8L19 23l-.8-2.2L16 20l2.2-.8L19 17z"/></svg></div>
+                    <h3 class="advantage-card__title">Услуги рядом</h3>
+                    <p class="advantage-card__text">Ветклиника, гостиница для животных, зоомагазин.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="services" id="services">
+        <div class="container">
+            <h2 class="section__title">Наши услуги</h2>
+            <div class="services__grid">
+                <div class="service-card">
+                    <h3 class="service-card__title">Ветклиника</h3>
+                    <p class="service-card__text">Приём, диагностика и лечение животных.</p>
+                </div>
+                <div class="service-card">
+                    <h3 class="service-card__title">Гостиница для животных</h3>
+                    <p class="service-card__text">Передержка и гостиница для питомцев.</p>
+                </div>
+                <div class="service-card">
+                    <h3 class="service-card__title">Зоомагазин</h3>
+                    <p class="service-card__text">Корма, товары и аксессуары для животных.</p>
+                </div>
+                <div class="service-card">
+                    <h3 class="service-card__title">Приём врача</h3>
+                    <p class="service-card__text">Осмотр и консультация.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="gallery" id="gallery">
+        <div class="container">
+            <h2 class="section__title">Галерея</h2>
+            <div class="gallery__grid">
+                <div class="gallery-item">
+                    <img src="assets/img/zoocentr-1.jpg" alt="Ветеринарная клиника Зооцентр, Ижевск, фото" class="gallery__img" loading="lazy">
+                </div>
+                <div class="gallery-item">
+                    <img src="assets/img/zoocentr-2.jpg" alt="Ветеринарная клиника Зооцентр, Ижевск, фото 2" class="gallery__img" loading="lazy">
+                </div>
+                <div class="gallery-item">
+                    <img src="assets/img/zoocentr-3.jpg" alt="Ветеринарная клиника Зооцентр, Ижевск, фото 3" class="gallery__img" loading="lazy">
+                </div>
+                <div class="gallery-item">
+                    <img src="assets/img/zoocentr-4.jpg" alt="Ветеринарная клиника Зооцентр, Ижевск, фото 4" class="gallery__img" loading="lazy">
+                </div>
+                <div class="gallery-item">
+                    <img src="assets/img/zoocentr-5.jpg" alt="Ветеринарная клиника Зооцентр, Ижевск, фото 5" class="gallery__img" loading="lazy">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="reviews" id="reviews">
+        <div class="container">
+            <div class="reviews__header">
+                <div class="reviews__rating">
+                    <span class="reviews__stars">★★★★★</span>
+                    <span class="reviews__count">4,8 — Яндекс.Карты · 173 оценки</span>
+                </div>
+                <a href="https://yandex.ru/maps/org/205387177225/" target="_blank" rel="noopener" class="btn btn--outline reviews__all">Все отзывы на Яндексе →</a>
+            </div>
+            <div class="reviews__grid">
+                <article class="review-card">
+                    <div class="review-card__header">
+                        <span class="review-card__author">Альбина Пантюхина</span>
+                        <span class="review-card__date">21 января 2024</span>
+                    </div>
+                    <p class="review-card__text">«Эльмира Зульфаровна отличный вет. врач, спасает всех моих животных уже на протяжении 10 лет!   Из последнего и самого необычного - это ювенильный целлюлит у щенков. Никто не мог понять, что с щенками, а она сразу поставила верный диагноз и назначила правильное лечение, щенки быстро поправились и теперь живее всех живых))   Спасибо огромное! Рекомендую от души!».</p>
+                </article>
+                <article class="review-card">
+                    <div class="review-card__header">
+                        <span class="review-card__author">Елена Ладыгина</span>
+                        <span class="review-card__date">12 марта 2024</span>
+                    </div>
+                    <p class="review-card__text">«Замечательная клиника. Профессиональные врачи, качественная работа. Уважительное отношение и к питомцам и к их владельцам. Спасибо за вашу работу!!!».</p>
+                </article>
+                <article class="review-card">
+                    <div class="review-card__header">
+                        <span class="review-card__author">Андрей К.</span>
+                        <span class="review-card__date">5 февраля 2025</span>
+                    </div>
+                    <p class="review-card__text">«Самый лучший ветцентр в Удмуртии ! Грамотный специалист, всегда на связи , всех своих собак только сюда возим и всем советуем».</p>
+                </article>
+                <article class="review-card">
+                    <div class="review-card__header">
+                        <span class="review-card__author">Елена Т.</span>
+                        <span class="review-card__date">14 апреля 2022</span>
+                    </div>
+                    <p class="review-card__text">«Спасибо огромное ветврачу! Прооперировали у кане-Корсо заворот третьего века. У собаки непростой характер, в других клиниках ветврачи отказывались оперировать, здесь пёс пошёл на контакт сразу! Никаких послеоперационных осложнений не было! Спасибо огромное!».</p>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <section class="faq" id="faq">
+        <div class="container">
+            <h2 class="section__title">Частые вопросы</h2>
+            <div class="faq__grid">
+                <div class="faq-item">
+                    <button class="faq-question" aria-expanded="false">
+                        Как записаться?
+                        <span class="faq-question__toggle">+</span>
+                    </button>
+                    <div class="faq-answer" hidden>
+                        <p>Позвоните по телефону +7 (912) 448-48-82 или напишите в ВКонтакте — подскажем свободное время.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question" aria-expanded="false">
+                        Где вы находитесь?
+                        <span class="faq-question__toggle">+</span>
+                    </button>
+                    <div class="faq-answer" hidden>
+                        <p>Ижевск, улица Холмогорова, 27А.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question" aria-expanded="false">
+                        В какие часы вы работаете?
+                        <span class="faq-question__toggle">+</span>
+                    </button>
+                    <div class="faq-answer" hidden>
+                        <p>Пн вых.; Вт–Сб 10:00–20:00; Вс вых.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question" aria-expanded="false">
+                        Сколько стоят услуги?
+                        <span class="faq-question__toggle">+</span>
+                    </button>
+                    <div class="faq-answer" hidden>
+                        <p>Стоимость зависит от услуги — уточняйте по телефону +7 (912) 448-48-82.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="contacts" id="contacts">
+        <div class="container contacts__wrapper">
+            <div class="contacts__info">
+                <h2 class="section__title">Контакты</h2>
+                <div class="contact-card"><span class="contact-card__label">Адрес</span><a href="https://yandex.ru/maps/org/205387177225/" target="_blank" rel="noopener" class="contact-card__value">Ижевск, улица Холмогорова, 27А</a></div><div class="contact-card"><span class="contact-card__label">Телефон</span><a href="tel:+79124484882" class="contact-card__value">+7 (912) 448-48-82</a></div><div class="contact-card"><span class="contact-card__label">ВКонтакте</span><a href="https://vk.com/zoocentr18" target="_blank" rel="noopener" class="contact-card__value">vk.com/zoocentr18</a></div><div class="contact-card"><span class="contact-card__label">WhatsApp</span><a href="https://wa.me/79124484882" target="_blank" rel="noopener" class="contact-card__value">wa.me/79124484882</a></div><div class="contact-card"><span class="contact-card__label">Режим работы</span><span class="contact-card__value">Пн вых.; Вт–Сб 10:00–20:00; Вс вых.</span></div>
+            </div>
+
+            <div class="contacts__form-wrap">
+                <div class="contact-form">
+                    <h3 class="contact-form__title">Оставьте заявку</h3>
+                    <form id="contactForm" action="https://formspree.io/f/VАШ_ID" method="POST" novalidate>
+                        <div class="form-group">
+                            <label class="form-label" for="fName">Имя</label>
+                            <input type="text" id="fName" name="name" class="form-input" required placeholder="Как к вам обращаться">
+                        </div>
+                        <div class="form-group">
+                            <label class="form-label" for="fPhone">Телефон</label>
+                            <input type="tel" id="fPhone" name="phone" class="form-input" required placeholder="+7 (___) ___-__-__">
+                        </div>
+                        <div class="form-group">
+                            <label class="form-label" for="fTime">Удобное время</label>
+                            <input type="text" id="fTime" name="time" class="form-input" placeholder="Например: завтра после 15:00">
+                        </div>
+                        <div class="form-group">
+                            <label class="form-label" for="fMsg">Комментарий</label>
+                            <textarea id="fMsg" name="message" class="form-textarea" rows="4" placeholder="Что вас интересует"></textarea>
+                        </div>
+                        <div class="form-group form-checkbox">
+                            <input type="checkbox" name="consent" id="consent" required>
+                            <label for="consent" class="form-label">Я согласен на обработку персональных данных</label>
+                        </div>
+                        <button type="submit" class="btn btn--primary btn--full" id="formSubmit">Отправить заявку</button>
+                    </form>
+                    <div id="formSuccess" class="form-success" hidden>
+                        <div class="form-success__icon">✔</div>
+                        <h4>Заявка отправлена!</h4>
+                        <p>Мы свяжемся с вами в ближайшее время.</p>
+                        <button type="button" class="btn btn--outline" id="formReset">Новая заявка</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container footer__wrapper">
+            <div class="footer__brand">
+                <a href="#hero" class="footer__logo">Зооцентр</a>
+                <p class="footer__text">Ветклиника в Ижевске, улица Холмогорова, 27А</p>
+            </div>
+            <div class="footer__contacts">
+                <a href="tel:+79124484882" class="footer__link">+7 (912) 448-48-82</a>
+                <a href="https://vk.com/zoocentr18" target="_blank" rel="noopener" class="footer__link">ВКонтакте</a>
+                <a href="https://wa.me/79124484882" target="_blank" rel="noopener" class="footer__link">WhatsApp</a>
+                <a href="#privacy" class="footer__link">Политика конфиденциальности</a>
+            </div>
+            <div class="footer__bottom">
+                <p>© 2026 Зооцентр. Все права защищены.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="assets/js/main.js"></script>
+</body>
+</html>
